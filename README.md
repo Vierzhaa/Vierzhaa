@@ -60,7 +60,7 @@
 <div align="center">
   <img align="center" src="https://streak-stats.demolab.com?user=Vierzhaa&locale=en&mode=daily&theme=midnight-purple&hide_border=false&border_radius=5&order=3" height="150" alt="streak graph"  />
   <br>
-  <img align="center"src="https://raw.githubusercontent.com/Vierzhaa/Vierzhaa/stats-output/stats.svg" height="150" alt="stats graph"  />
+  <!-- <img align="center"src="https://raw.githubusercontent.com/Vierzhaa/Vierzhaa/stats-output/stats.svg" height="150" alt="stats graph"  /> -->
   <img align="center"src="https://raw.githubusercontent.com/Vierzhaa/Vierzhaa/languages-output/languages.svg" height="105" alt="languages graph"  />
   <br>
   
